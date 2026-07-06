@@ -14,18 +14,3 @@ Python Developer | AI Enthusiast | Future Software Engineer
 </p>
 
 ---
-
-## 🚀 About Me
-
-- 🌱 Learning AI & Machine Learning
-- 💻 Python Developer
-- 📚 B.Tech Student
-- 🎯 Goal: Software Engineer
-
----
-
-## 🛠 Skills
-
-Python • HTML • CSS • JavaScript • Git • GitHub
-
----
