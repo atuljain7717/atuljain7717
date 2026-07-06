@@ -13,7 +13,6 @@ Python Developer | AI Enthusiast | Future Software Engineer
   <img src="banner.png.jpeg" width="100%" alt="Banner">
 </p>
 
-<h1 align="center">Hi 👋, I'm Atul Mahaiskar</h1>
 ---
 
 ## 🚀 About Me
